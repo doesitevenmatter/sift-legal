@@ -7,7 +7,7 @@ permalink: /terms/
 
 **Last updated:** 2026-07-21
 
-These Terms of Service ("Terms") govern your use of **Sift** ("the app"), an Atlassian Forge app for Jira Service Management (JSM) that uses AI to help agents triage incoming requests — flagging likely duplicate tickets and drafting replies to low-information requests. The app is provided by **Komras Labs** ("we", "us"). By installing or using the app, you ("you", "your organization") agree to these Terms. If you do not agree, do not install or use the app.
+These Terms of Service ("Terms") govern your use of **Sift** ("the app"), an Atlassian Forge app for Jira Service Management (JSM) that uses AI to help agents triage incoming requests — flagging likely duplicate tickets and drafting replies to low-information requests. The app is provided by **Ravel** ("we", "us"). By installing or using the app, you ("you", "your organization") agree to these Terms. If you do not agree, do not install or use the app.
 
 ## 1. The service
 
